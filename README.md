@@ -1,2 +1,15 @@
-# BaekjoonHub
-This is an auto push repository for Baekjoon Online Judge created with [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub).
+# 🐍 Baekjoon with Python
+
+파이썬으로 백준 문제를 풀며 알고리즘을 공부하는 저장소입니다.
+
+## 🎯 목표
+- 하루 한 문제 이상 꾸준히 풀기
+- 기본 자료구조와 알고리즘 익히기 (구현, 정렬, 탐색, DP, 그래프 등)
+- 파이썬 문법과 내장 함수에 익숙해지기
+
+## 🛠 사용 언어
+- Python 3
+
+## 📁 폴더 구조
+- 백준/Bronze, Silver, Gold … : 난이도별 풀이
+- 각 문제 폴더 : 풀이 코드(`.py`)와 문제 정보(`README.md`)
